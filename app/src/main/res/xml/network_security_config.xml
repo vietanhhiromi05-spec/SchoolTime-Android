@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Chỉ cho phép kết nối HTTPS an toàn trên toàn bộ ứng dụng -->
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">tnut.edu.vn</domain>
+    </domain-config>
+</network-security-config>
